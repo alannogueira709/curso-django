@@ -1,12 +1,8 @@
-from django.contrib import admin
 from django.urls import path
-from recipes.views import home, contact_view, about_view
+from recipes.views import home
 
 
 
-urlpatterns = [
-    path('admin/', admin.site.urls),
-    path('about/', about_view ),    
+urlpatterns = [    
     path('', home),
-    path('contact/', contact_view)
 ]
